@@ -1,0 +1,6 @@
+@Inventory_Project_HostAddress = http://localhost:5261
+
+GET {{Inventory_Project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

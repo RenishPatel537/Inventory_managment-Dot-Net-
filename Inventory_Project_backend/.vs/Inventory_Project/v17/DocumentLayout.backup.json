@@ -1,0 +1,970 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\orderscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\orderscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\billcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\billcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\publicclasses\\uploadhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:publicclasses\\uploadhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\sale\\saledetailitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\sale\\saledetailitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\login\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\login\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\cart\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\cart\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\cart\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\cart\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\models\\salesdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:models\\salesdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\sale\\customerorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\sale\\customerorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\sale\\salereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\sale\\salereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\sale\\saledetailreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\sale\\saledetailreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\sale\\saleinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\sale\\saleinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\login\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\login\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\product\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\product\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\bill\\billcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\bill\\billcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\bill\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\bill\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\uploadcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\uploadcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\bill\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\bill\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\purchasedetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\purchasedetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\sale\\salecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\sale\\salecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\fluentvalidation\\productdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:fluentvalidation\\productdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\mappings\\automapperprofile .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:mappings\\automapperprofile .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\fluentvalidation\\userdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:fluentvalidation\\userdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\user\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\user\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\supplier\\suppliercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\supplier\\suppliercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\fluentvalidation\\supplierdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:fluentvalidation\\supplierdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\fluentvalidation\\saledetaildtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:fluentvalidation\\saledetaildtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\sale\\saledetailcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\sale\\saledetailcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\fluentvalidation\\purchasedetaildtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:fluentvalidation\\purchasedetaildtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\purchase\\purchasedetailcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\purchase\\purchasedetailcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\fluentvalidation\\purchasedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:fluentvalidation\\purchasedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\purchase\\purchasecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\purchase\\purchasecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\product\\productreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\product\\productreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\models\\imageuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:models\\imageuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\dashboard\\lowstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\dashboard\\lowstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\fluentvalidation\\categorydtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:fluentvalidation\\categorydtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\purchase\\purchasedetailreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\purchase\\purchasedetailreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\purchase\\purchasereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\purchase\\purchasereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\purchase\\purchasedetailitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\purchase\\purchasedetailitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\models\\purchasedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:models\\purchasedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\purchase\\purchaseinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\purchase\\purchaseinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\user\\userreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\user\\userreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|d:\\sem-5\\sem_5_lab\\.net\\project\\inventory_project\\dtos\\supplier\\supplierreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3781252E-DA19-400C-8BC9-131679BCEE3F}|Inventory_Project.csproj|solutionrelative:dtos\\supplier\\supplierreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:23:40.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T03:42:32.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T12:12:55.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T03:20:03.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BillController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\BillController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BillController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\BillController.cs",
+              "RelativeToolTip": "Controllers\\BillController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T04:55:00.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersController .cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\OrdersController .cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController .cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\OrdersController .cs",
+              "RelativeToolTip": "Controllers\\OrdersController .cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAYwBQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:44:47.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAkwFMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T13:35:04.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Services\\TokenService.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Services\\TokenService.cs",
+              "RelativeToolTip": "Services\\TokenService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:55:46.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UploadHandler.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\PublicClasses\\UploadHandler.cs",
+              "RelativeDocumentMoniker": "PublicClasses\\UploadHandler.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\PublicClasses\\UploadHandler.cs",
+              "RelativeToolTip": "PublicClasses\\UploadHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T15:46:30.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB8AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:19:06.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Login\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Login\\RegisterDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Login\\RegisterDto.cs",
+              "RelativeToolTip": "DTOs\\Login\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:10:52.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SaleReadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleReadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Sale\\SaleReadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleReadDto.cs",
+              "RelativeToolTip": "DTOs\\Sale\\SaleReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T02:54:13.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Cart\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Cart\\CartItemDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Cart\\CartItemDto.cs",
+              "RelativeToolTip": "DTOs\\Cart\\CartItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:26:03.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SaleDetailItemDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleDetailItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Sale\\SaleDetailItemDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleDetailItemDto.cs",
+              "RelativeToolTip": "DTOs\\Sale\\SaleDetailItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T03:10:23.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CheckoutDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Cart\\CheckoutDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Cart\\CheckoutDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Cart\\CheckoutDto.cs",
+              "RelativeToolTip": "DTOs\\Cart\\CheckoutDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:27:04.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T12:31:50.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CustomerOrderDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\CustomerOrderDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Sale\\CustomerOrderDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\CustomerOrderDto.cs",
+              "RelativeToolTip": "DTOs\\Sale\\CustomerOrderDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wBoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T10:03:54.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SaleController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\SaleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SaleController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\SaleController.cs",
+              "RelativeToolTip": "Controllers\\SaleController.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAmwNIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T03:03:18.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "Models\\Sale.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\Sale.cs",
+              "RelativeToolTip": "Models\\Sale.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T15:54:44.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SalesDetail.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\SalesDetail.cs",
+              "RelativeDocumentMoniker": "Models\\SalesDetail.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\SalesDetail.cs",
+              "RelativeToolTip": "Models\\SalesDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T15:55:19.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PurchaseController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T12:34:04.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InvoiceController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T12:12:25.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SaleInfoDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleInfoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Sale\\SaleInfoDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleInfoDto.cs",
+              "RelativeToolTip": "DTOs\\Sale\\SaleInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T03:05:27.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SaleDetailReadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleDetailReadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Sale\\SaleDetailReadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleDetailReadDto.cs",
+              "RelativeToolTip": "DTOs\\Sale\\SaleDetailReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T03:40:49.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ImageController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\ImageController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ImageController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\ImageController.cs",
+              "RelativeToolTip": "Controllers\\ImageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:12:58.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Product\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Product\\ProductCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Product\\ProductCreateDto.cs",
+              "RelativeToolTip": "DTOs\\Product\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T11:39:03.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Login\\LoginDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Login\\LoginDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Login\\LoginDto.cs",
+              "RelativeToolTip": "DTOs\\Login\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:21:24.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BillCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Bill\\BillCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Bill\\BillCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Bill\\BillCreateDto.cs",
+              "RelativeToolTip": "DTOs\\Bill\\BillCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:17:16.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UploadController .cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\UploadController .cs",
+              "RelativeDocumentMoniker": "Controllers\\UploadController .cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\UploadController .cs",
+              "RelativeToolTip": "Controllers\\UploadController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T03:48:01.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SupplierController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\SupplierController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SupplierController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\SupplierController.cs",
+              "RelativeToolTip": "Controllers\\SupplierController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwEkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T14:36:49.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Bill\\Item.cs",
+              "RelativeDocumentMoniker": "DTOs\\Bill\\Item.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Bill\\Item.cs",
+              "RelativeToolTip": "DTOs\\Bill\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:19:37.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T14:36:51.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Bill\\Invoice.cs",
+              "RelativeDocumentMoniker": "DTOs\\Bill\\Invoice.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Bill\\Invoice.cs",
+              "RelativeToolTip": "DTOs\\Bill\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T13:13:03.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PurchaseDetailController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\PurchaseDetailController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PurchaseDetailController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\PurchaseDetailController.cs",
+              "RelativeToolTip": "Controllers\\PurchaseDetailController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T06:42:27.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T03:33:06.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SaleCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Sale\\SaleCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleCreateDto.cs",
+              "RelativeToolTip": "DTOs\\Sale\\SaleCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T02:53:36.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ProductDtoValidator.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\ProductDtoValidator.cs",
+              "RelativeDocumentMoniker": "FluentValidation\\ProductDtoValidator.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\ProductDtoValidator.cs",
+              "RelativeToolTip": "FluentValidation\\ProductDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:22:46.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AutoMapperProfile .cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Mappings\\AutoMapperProfile .cs",
+              "RelativeDocumentMoniker": "Mappings\\AutoMapperProfile .cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Mappings\\AutoMapperProfile .cs",
+              "RelativeToolTip": "Mappings\\AutoMapperProfile .cs",
+              "ViewState": "AgIAACAAAAAAAAAAACBjwDMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T03:28:05.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserDtoValidator.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\UserDtoValidator.cs",
+              "RelativeDocumentMoniker": "FluentValidation\\UserDtoValidator.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\UserDtoValidator.cs",
+              "RelativeToolTip": "FluentValidation\\UserDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:56:13.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\User\\UserCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\User\\UserCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\User\\UserCreateDto.cs",
+              "RelativeToolTip": "DTOs\\User\\UserCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T03:51:10.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SaleDetailDtoValidator.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\SaleDetailDtoValidator.cs",
+              "RelativeDocumentMoniker": "FluentValidation\\SaleDetailDtoValidator.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\SaleDetailDtoValidator.cs",
+              "RelativeToolTip": "FluentValidation\\SaleDetailDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:52:07.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SupplierDtoValidator.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\SupplierDtoValidator.cs",
+              "RelativeDocumentMoniker": "FluentValidation\\SupplierDtoValidator.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\SupplierDtoValidator.cs",
+              "RelativeToolTip": "FluentValidation\\SupplierDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:54:23.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PurchaseDetailDtoValidator.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\PurchaseDetailDtoValidator.cs",
+              "RelativeDocumentMoniker": "FluentValidation\\PurchaseDetailDtoValidator.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\PurchaseDetailDtoValidator.cs",
+              "RelativeToolTip": "FluentValidation\\PurchaseDetailDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:37:26.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PurchaseDetailCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseDetailCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Purchase\\PurchaseDetailCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseDetailCreateDto.cs",
+              "RelativeToolTip": "DTOs\\Purchase\\PurchaseDetailCreateDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T13:05:54.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SupplierCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Supplier\\SupplierCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Supplier\\SupplierCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Supplier\\SupplierCreateDto.cs",
+              "RelativeToolTip": "DTOs\\Supplier\\SupplierCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T12:17:27.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PurchaseDtoValidator.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\PurchaseDtoValidator.cs",
+              "RelativeDocumentMoniker": "FluentValidation\\PurchaseDtoValidator.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\PurchaseDtoValidator.cs",
+              "RelativeToolTip": "FluentValidation\\PurchaseDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:32:13.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SaleDetailCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleDetailCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Sale\\SaleDetailCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Sale\\SaleDetailCreateDto.cs",
+              "RelativeToolTip": "DTOs\\Sale\\SaleDetailCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T02:54:40.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProductReadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Product\\ProductReadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Product\\ProductReadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Product\\ProductReadDto.cs",
+              "RelativeToolTip": "DTOs\\Product\\ProductReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T11:39:24.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "PurchaseCreateDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseCreateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Purchase\\PurchaseCreateDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseCreateDto.cs",
+              "RelativeToolTip": "DTOs\\Purchase\\PurchaseCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T13:02:42.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ImageUploadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\ImageUploadDto.cs",
+              "RelativeDocumentMoniker": "Models\\ImageUploadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\ImageUploadDto.cs",
+              "RelativeToolTip": "Models\\ImageUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T03:50:17.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LowStock.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Dashboard\\LowStock.cs",
+              "RelativeDocumentMoniker": "DTOs\\Dashboard\\LowStock.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Dashboard\\LowStock.cs",
+              "RelativeToolTip": "DTOs\\Dashboard\\LowStock.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T12:04:23.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CategoryDtoValidator.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\CategoryDtoValidator.cs",
+              "RelativeDocumentMoniker": "FluentValidation\\CategoryDtoValidator.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\FluentValidation\\CategoryDtoValidator.cs",
+              "RelativeToolTip": "FluentValidation\\CategoryDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T03:39:28.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "PurchaseDetailReadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseDetailReadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Purchase\\PurchaseDetailReadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseDetailReadDto.cs",
+              "RelativeToolTip": "DTOs\\Purchase\\PurchaseDetailReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T13:08:38.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "PurchaseReadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseReadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Purchase\\PurchaseReadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseReadDto.cs",
+              "RelativeToolTip": "DTOs\\Purchase\\PurchaseReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T13:07:54.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PurchaseDetailItemDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseDetailItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Purchase\\PurchaseDetailItemDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseDetailItemDto.cs",
+              "RelativeToolTip": "DTOs\\Purchase\\PurchaseDetailItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T06:07:31.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PurchaseDetail.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\PurchaseDetail.cs",
+              "RelativeDocumentMoniker": "Models\\PurchaseDetail.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\Models\\PurchaseDetail.cs",
+              "RelativeToolTip": "Models\\PurchaseDetail.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T15:20:03.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "PurchaseInfoDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseInfoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Purchase\\PurchaseInfoDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Purchase\\PurchaseInfoDto.cs",
+              "RelativeToolTip": "DTOs\\Purchase\\PurchaseInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T06:06:17.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "SupplierReadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Supplier\\SupplierReadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Supplier\\SupplierReadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\Supplier\\SupplierReadDto.cs",
+              "RelativeToolTip": "DTOs\\Supplier\\SupplierReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T12:17:43.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UserReadDto.cs",
+              "DocumentMoniker": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\User\\UserReadDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\User\\UserReadDto.cs",
+              "ToolTip": "D:\\SEM-5\\sem_5_Lab\\.NET\\Project\\Inventory_Project\\DTOs\\User\\UserReadDto.cs",
+              "RelativeToolTip": "DTOs\\User\\UserReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T03:52:04.688Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
